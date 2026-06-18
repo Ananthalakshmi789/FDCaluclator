@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FD Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>FD - Fixed Deposit Calculator</h1>
+    <p class="subtitle">Quarterly Cumulative - Interest Compounded 4 Times/Year</p>
+
+    <div class="row">
+        <label>Fixed Deposit Amount</label>
+        <input type="number" id="amount" value="450000">
+    </div>
+    <input type="range" id="amountRange" min="10000" max="1000000" value="450000">
+
+    <div class="row">
+        <label>Interest Rate (%)</label>
+        <input type="number" id="rate" value="8.5" step="0.1">
+    </div>
+    <input type="range" id="rateRange" min="1" max="15" value="8.5" step="0.1">
+
+    <div class="row">
+        <label>Time (Years)</label>
+        <input type="number" id="years" value="7">
+    </div>
+    <input type="range" id="yearRange" min="1" max="20" value="7">
+
+    <div class="chart-container">
+        <div class="circle" id="circle">
+            <div class="inner">
+                <span id="percent">77.01%</span><br>
+                Est. Returns
+            </div>
+        </div>
+    </div>
+
+    <div class="result">
+        <p>Initial Investment <span id="investment">4,50,000</span></p>
+        <p>Est. Returns <span id="returns">3,60,794</span></p>
+        <p>Maturity Value <span id="maturity">8,10,794</span></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
